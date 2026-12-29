@@ -33,9 +33,15 @@ You start a long agent run, close your laptop, and it goes to sleep mid-task. So
 | **Keep Awake** | Your Mac stays on until you change it. |
 | **While Agents Run** | Your Mac stays on while Claude Code, Codex or T3 Code is working, and can sleep about 2 minutes after they finish. |
 
-Your screen can still turn off to save power.
-
 Click the cat to switch modes or see how many agents are working. Hover over that line to see which ones.
+
+## Your screen still turns off
+
+That's normal. Sowlic keeps your Mac running, not your screen, so your agents, downloads and music carry on in the dark.
+
+- **When you close the lid**, the built-in screen turns off. An external monitor stays on.
+- **When you step away**, the screen turns off on your usual schedule. To change that, go to **System Settings → Lock Screen**.
+- **When you come back**, you may need to unlock your Mac. Everything will still be running.
 
 ## Install
 
