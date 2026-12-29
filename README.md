@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/screenshot.png" width="628" alt="Sowlic's real menu on a Mac: While Agents Run is selected, 1 agent is working, and a tooltip lists Claude Code and T3 Code">
+
 <img src="assets/logo.png" width="128" alt="Sowlic icon: a wide-awake cat with coffee">
 
 # Sowlic
@@ -8,14 +10,12 @@
 
 A tiny caffeinated cat in your Mac's menu bar that keeps it awake,<br>even with the lid closed, for as long as your coding agents are working.
 
-[![Download](https://img.shields.io/badge/Download-for_Mac-C96B40?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/GreenKeewi/sowlic/releases/latest)
+[![Download](https://img.shields.io/badge/Download-for_Mac-3F7DB5?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/GreenKeewi/sowlic/releases/latest)
 
 [![CI](https://github.com/GreenKeewi/sowlic/actions/workflows/ci.yml/badge.svg)](https://github.com/GreenKeewi/sowlic/actions/workflows/ci.yml)
-![macOS 14+](https://img.shields.io/badge/macOS-14%2B-3B2A22)
-![Swift 6](https://img.shields.io/badge/Swift-6-D9774A)
-[![MIT license](https://img.shields.io/badge/license-MIT-A9714B)](LICENSE)
-
-<img src="assets/hero.png" alt="Sowlic's menu open in the Mac menu bar, with While Agents Run selected and 2 agents working">
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-173C5D)
+![Swift 6](https://img.shields.io/badge/Swift-6-7DB4DE)
+[![MIT license](https://img.shields.io/badge/license-MIT-3F7DB5)](LICENSE)
 
 </div>
 
@@ -35,13 +35,7 @@ You start a long agent run, close your laptop, and it goes to sleep mid-task. So
 
 Your screen can still turn off to save power.
 
-## See it in action
-
-<div align="center">
-<img src="assets/screenshot.png" width="628" alt="Sowlic's real menu on a Mac: While Agents Run is selected, 1 agent is working, and a tooltip lists Claude Code and T3 Code">
-</div>
-
-The cat in your menu bar shows the current state at a glance. Click it to switch modes or see how many agents are working, and hover over that line to see which ones.
+Click the cat to switch modes or see how many agents are working. Hover over that line to see which ones.
 
 ## Install
 
