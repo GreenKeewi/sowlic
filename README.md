@@ -35,6 +35,14 @@ You start a long agent run, close your laptop, and it goes to sleep mid-task. So
 
 Your screen can still turn off to save power.
 
+## See it in action
+
+<div align="center">
+<img src="assets/screenshot.png" width="628" alt="Sowlic's real menu on a Mac: While Agents Run is selected, 1 agent is working, and a tooltip lists Claude Code and T3 Code">
+</div>
+
+The cat in your menu bar shows the current state at a glance. Click it to switch modes or see how many agents are working, and hover over that line to see which ones.
+
 ## Install
 
 1. [Download the latest DMG](https://github.com/GreenKeewi/sowlic/releases/latest) and drag the cat into **Applications**.
