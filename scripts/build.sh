@@ -1,10 +1,11 @@
 #!/bin/sh
-# Builds dist/Sowlic.app for this Mac, or for Apple silicon and Intel with UNIVERSAL=1.
+# Builds .build/Sowlic.app for this Mac, or for Apple silicon and Intel with UNIVERSAL=1.
 # Signs for local use only unless SIGN_IDENTITY names a Developer ID.
 set -e
 cd "$(dirname "$0")/.."
 VERSION=${VERSION:-$(cat VERSION)}
-APP=dist/Sowlic.app
+# Kept in a hidden folder so Spotlight and Launchpad only ever show the installed app.
+APP=.build/Sowlic.app
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 
